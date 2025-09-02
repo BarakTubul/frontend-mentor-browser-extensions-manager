@@ -1,0 +1,16 @@
+body{
+    height: 100vh;
+    font-family: 'Noto Sans';
+}
+
+p{
+    font-size: 16px;
+}
+#extensionsPage{
+    background-color: #050B21;
+    height: 100%;
+}
+#extensionsHeader{
+    display:flex;
+    background-color: #1F2535;
+}
